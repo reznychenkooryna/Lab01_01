@@ -1,0 +1,7 @@
+﻿  UnitTest1.cpp
+     Создается библиотека D:\2 семестр\ООП\ЛР-1\Lab1.1\x64\Debug\UnitTest1.lib и объект D:\2 семестр\ООП\ЛР-1\Lab1.1\x64\Debug\UnitTest1.exp
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: bool __cdecl Number::Init(int,int)" (?Init@Number@@QEAA_NHH@Z) в функции "public: void __cdecl UnitTest1::UnitTest1::TestInitValidation(void)" (?TestInitValidation@UnitTest1@1@QEAAXXZ).
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: void __cdecl Number::Display(void)const " (?Display@Number@@QEBAXXZ) в функции main.
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: void __cdecl Number::Read(void)" (?Read@Number@@QEAAXXZ) в функции main.
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: void __cdecl Number::multiply(int)" (?multiply@Number@@QEAAXH@Z) в функции "public: void __cdecl UnitTest1::UnitTest1::TestMultiply(void)" (?TestMultiply@UnitTest1@1@QEAAXXZ).
+D:\2 семестр\ООП\ЛР-1\Lab1.1\x64\Debug\UnitTest1.dll : fatal error LNK1120: неразрешенных внешних элементов: 4
